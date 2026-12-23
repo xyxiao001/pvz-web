@@ -4,7 +4,6 @@
 
 用 TypeScript 与 PixiJS 重写游戏逻辑和渲染，让经典庭院与二代时空冒险在同一个站点游玩。两代游戏独立开发、独立存档，也可以分别安装为 PWA。
 
-**[游玩 PVZ1 →](https://pvz-web-khaki.vercel.app/)** · **[游玩 PVZ2 →](https://pvz-web-khaki.vercel.app/pvz2/)**
 
 ## 两代游戏，各自完整推进
 
